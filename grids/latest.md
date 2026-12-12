@@ -1,6 +1,6 @@
 ## base
 
-### design split · Corp 346 of 576 · decision 41 ms
+### design split · Corp 346 of 576 · decision 39 ms
 
 | Corp \ Runner | Party Hard | Stolen Goods | Planning Ahead | total |
 |---|---|---|---|---|
@@ -9,9 +9,9 @@
 | Hyper Velocity | 14 | 18 | 23 | 55 |
 | Quick and Dirty | 32 | 33 | 29 | 94 |
 
-Corp mistakes: Hyper Velocity stolen-from-remote 93, Quick and Dirty stolen-from-remote 67, Discretion Advised stolen-from-remote 57, Discretion Advised unrezzable-install 49, Advanced Yomi stolen-from-remote 44, Quick and Dirty unrezzable-install 44, Hyper Velocity rich-credit-click 43, Hyper Velocity broke-streak 27
+Corp mistakes: Hyper Velocity stolen-from-remote 93, Quick and Dirty stolen-from-remote 67, Discretion Advised stolen-from-remote 57, Discretion Advised unrezzable-install 49, Quick and Dirty unrezzable-install 44, Advanced Yomi stolen-from-remote 43, Hyper Velocity rich-credit-click 43, Hyper Velocity broke-streak 27
 
-### test split · Corp 378 of 576 · decision 40 ms
+### test split · Corp 378 of 576 · decision 38 ms
 
 | Corp \ Runner | Party Hard | Stolen Goods | Planning Ahead | total |
 |---|---|---|---|---|
@@ -20,9 +20,9 @@ Corp mistakes: Hyper Velocity stolen-from-remote 93, Quick and Dirty stolen-from
 | Hyper Velocity | 24 | 28 | 27 | 79 |
 | Quick and Dirty | 31 | 31 | 28 | 90 |
 
-Corp mistakes: Hyper Velocity stolen-from-remote 94, Hyper Velocity rich-credit-click 58, Discretion Advised unrezzable-install 57, Quick and Dirty stolen-from-remote 57, Advanced Yomi stolen-from-remote 45, Discretion Advised stolen-from-remote 40, Hyper Velocity broke-streak 39, Quick and Dirty unrezzable-install 34
+Corp mistakes: Hyper Velocity stolen-from-remote 94, Hyper Velocity rich-credit-click 58, Discretion Advised unrezzable-install 57, Quick and Dirty stolen-from-remote 57, Advanced Yomi stolen-from-remote 43, Discretion Advised stolen-from-remote 40, Hyper Velocity broke-streak 39, Quick and Dirty unrezzable-install 34
 
-### design split · Runner 274 of 576 · decision 26 ms
+### design split · Runner 274 of 576 · decision 22 ms
 
 | Corp \ Runner | Party Hard | Stolen Goods | Planning Ahead | total |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ Corp mistakes: Hyper Velocity stolen-from-remote 94, Hyper Velocity rich-credit-
 
 Runner mistakes: Stolen Goods paid-and-stopped-new-ice 66, Stolen Goods rich-credit-click 62, Planning Ahead paid-and-stopped-new-ice 62, Party Hard paid-and-stopped-new-ice 41, Party Hard rich-credit-click 21, Stolen Goods paid-and-stopped-known-ice 20, Planning Ahead rich-credit-click 18, Planning Ahead paid-and-stopped-known-ice 16
 
-### test split · Runner 264 of 576 · decision 26 ms
+### test split · Runner 264 of 576 · decision 22 ms
 
 | Corp \ Runner | Party Hard | Stolen Goods | Planning Ahead | total |
 |---|---|---|---|---|
@@ -42,4 +42,4 @@ Runner mistakes: Stolen Goods paid-and-stopped-new-ice 66, Stolen Goods rich-cre
 | Hyper Velocity | 30 | 24 | 25 | 79 |
 | Quick and Dirty | 22 | 12 | 25 | 59 |
 
-Runner mistakes: Stolen Goods paid-and-stopped-new-ice 65, Party Hard paid-and-stopped-new-ice 55, Planning Ahead paid-and-stopped-new-ice 53, Party Hard rich-credit-click 45, Planning Ahead rich-credit-click 41, Stolen Goods rich-credit-click 23, Party Hard paid-and-stopped-known-ice 18, Planning Ahead paid-and-stopped-known-ice 18
+Runner mistakes: Stolen Goods paid-and-stopped-new-ice 65, Party Hard paid-and-stopped-new-ice 55, Planning Ahead paid-and-stopped-new-ice 53, Party Hard rich-credit-click 45, Planning Ahead rich-credit-click 41, Stolen Goods rich-credit-click 23, Planning Ahead paid-and-stopped-known-ice 19, Party Hard paid-and-stopped-known-ice 17
