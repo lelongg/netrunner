@@ -7,9 +7,9 @@
           "side": "corp",
           "opponent": "ref",
           "games": 48,
-          "total": 346,
+          "total": 345,
           "played": 576,
-          "decisionMs": 35.62499999999999,
+          "decisionMs": 39.10833333333333,
           "mistakes": {
             "Discretion Advised thin-install": 7,
             "Discretion Advised thin-install-stolen": 3,
@@ -19,11 +19,11 @@
             "Discretion Advised rich-credit-click": 21,
             "Discretion Advised broke-streak": 4,
             "Discretion Advised broke-with-economy-in-hand": 11,
-            "Advanced Yomi stolen-from-remote": 42,
+            "Advanced Yomi stolen-from-remote": 43,
             "Advanced Yomi rez-to-broke": 7,
             "Advanced Yomi thin-install": 9,
             "Advanced Yomi broke-with-economy-in-hand": 4,
-            "Advanced Yomi unrezzable-install": 18,
+            "Advanced Yomi unrezzable-install": 17,
             "Advanced Yomi rich-credit-click": 17,
             "Advanced Yomi broke-streak": 11,
             "Hyper Velocity rez-to-broke": 14,
@@ -48,9 +48,9 @@
           "side": "corp",
           "opponent": "ref",
           "games": 48,
-          "total": 380,
+          "total": 379,
           "played": 576,
-          "decisionMs": 34.69166666666666,
+          "decisionMs": 37.875,
           "mistakes": {
             "Discretion Advised stolen-from-remote": 40,
             "Discretion Advised unrezzable-install": 57,
@@ -61,10 +61,10 @@
             "Discretion Advised broke-streak": 8,
             "Discretion Advised thin-install-stolen": 4,
             "Advanced Yomi rich-credit-click": 8,
-            "Advanced Yomi stolen-from-remote": 43,
+            "Advanced Yomi stolen-from-remote": 42,
             "Advanced Yomi thin-install": 11,
-            "Advanced Yomi unrezzable-install": 25,
-            "Advanced Yomi broke-streak": 6,
+            "Advanced Yomi unrezzable-install": 24,
+            "Advanced Yomi broke-streak": 5,
             "Advanced Yomi rez-to-broke": 5,
             "Advanced Yomi broke-with-economy-in-hand": 3,
             "Advanced Yomi thin-install-stolen": 1,
@@ -90,9 +90,9 @@
           "side": "runner",
           "opponent": "ref",
           "games": 48,
-          "total": 275,
+          "total": 274,
           "played": 576,
-          "decisionMs": 22.058333333333334,
+          "decisionMs": 21.50833333333333,
           "mistakes": {
             "Party Hard paid-and-stopped-known-ice": 15,
             "Party Hard paid-and-stopped-new-ice": 41,
@@ -100,8 +100,8 @@
             "Stolen Goods rich-credit-click": 62,
             "Stolen Goods paid-and-stopped-known-ice": 20,
             "Stolen Goods paid-and-stopped-new-ice": 66,
-            "Planning Ahead paid-and-stopped-new-ice": 61,
-            "Planning Ahead paid-and-stopped-known-ice": 16,
+            "Planning Ahead paid-and-stopped-new-ice": 62,
+            "Planning Ahead paid-and-stopped-known-ice": 17,
             "Planning Ahead rich-credit-click": 18,
             "Planning Ahead paid-and-stopped-jacked-out": 1
           }
@@ -110,19 +110,19 @@
           "side": "runner",
           "opponent": "ref",
           "games": 48,
-          "total": 265,
+          "total": 267,
           "played": 576,
-          "decisionMs": 21.291666666666664,
+          "decisionMs": 20.883333333333333,
           "mistakes": {
             "Party Hard paid-and-stopped-new-ice": 55,
             "Party Hard paid-and-stopped-known-ice": 18,
-            "Party Hard rich-credit-click": 47,
+            "Party Hard rich-credit-click": 45,
             "Stolen Goods paid-and-stopped-new-ice": 65,
             "Stolen Goods paid-and-stopped-known-ice": 15,
             "Stolen Goods rich-credit-click": 23,
             "Stolen Goods paid-and-stopped-jacked-out": 1,
-            "Planning Ahead paid-and-stopped-new-ice": 55,
-            "Planning Ahead rich-credit-click": 41,
+            "Planning Ahead paid-and-stopped-new-ice": 52,
+            "Planning Ahead rich-credit-click": 44,
             "Planning Ahead paid-and-stopped-known-ice": 19
           }
         }
@@ -162,8 +162,8 @@
         "corp:broke-streak": 2,
         "corp:broke-with-economy-in-hand": 8
       },
-      "decisionMs": 26.6,
-      "decisionMaxMs": 1313.5
+      "decisionMs": 41.4,
+      "decisionMaxMs": 1831.7
     },
     {
       "config": "base",
@@ -195,8 +195,8 @@
         "corp:broke-streak": 1,
         "corp:thin-install-stolen": 1
       },
-      "decisionMs": 28.5,
-      "decisionMaxMs": 1020.4
+      "decisionMs": 43,
+      "decisionMaxMs": 1642.1
     },
     {
       "config": "base",
@@ -228,8 +228,8 @@
         "runner:paid-and-stopped-new-ice": 6,
         "corp:broke-streak": 2
       },
-      "decisionMs": 49.9,
-      "decisionMaxMs": 1974.2
+      "decisionMs": 40.4,
+      "decisionMaxMs": 1562.9
     },
     {
       "config": "base",
@@ -262,8 +262,8 @@
         "corp:thin-install": 6,
         "corp:thin-install-stolen": 1
       },
-      "decisionMs": 51.1,
-      "decisionMaxMs": 2291.5
+      "decisionMs": 41.2,
+      "decisionMaxMs": 1804.7
     },
     {
       "config": "base",
@@ -295,8 +295,8 @@
         "corp:rich-credit-click": 2,
         "corp:thin-install": 1
       },
-      "decisionMs": 48.3,
-      "decisionMaxMs": 1811.5
+      "decisionMs": 64.9,
+      "decisionMaxMs": 2549
     },
     {
       "config": "base",
@@ -329,8 +329,8 @@
         "corp:rich-credit-click": 2,
         "corp:broke-streak": 3
       },
-      "decisionMs": 40.7,
-      "decisionMaxMs": 2166.6
+      "decisionMs": 53.8,
+      "decisionMaxMs": 3426.2
     },
     {
       "config": "base",
@@ -351,20 +351,20 @@
         "Decked": 1
       },
       "mistakes": {
-        "runner:paid-and-stopped-known-ice": 11,
+        "runner:paid-and-stopped-known-ice": 10,
         "runner:paid-and-stopped-new-ice": 16,
         "runner:rich-credit-click": 46,
-        "corp:stolen-from-remote": 14,
+        "corp:stolen-from-remote": 15,
         "corp:rez-to-broke": 4,
         "corp:thin-install": 4,
         "corp:broke-with-economy-in-hand": 1,
-        "corp:unrezzable-install": 5,
+        "corp:unrezzable-install": 4,
         "corp:rich-credit-click": 2,
         "runner:paid-and-stopped-jacked-out": 2,
         "corp:broke-streak": 2
       },
-      "decisionMs": 58.3,
-      "decisionMaxMs": 1667.3
+      "decisionMs": 35.6,
+      "decisionMaxMs": 1000
     },
     {
       "config": "base",
@@ -388,7 +388,7 @@
         "corp:rich-credit-click": 4,
         "corp:stolen-from-remote": 16,
         "runner:rich-credit-click": 40,
-        "runner:paid-and-stopped-new-ice": 14,
+        "runner:paid-and-stopped-new-ice": 13,
         "runner:paid-and-stopped-known-ice": 7,
         "corp:thin-install": 4,
         "corp:unrezzable-install": 7,
@@ -396,8 +396,8 @@
         "corp:rez-to-broke": 1,
         "runner:paid-and-stopped-jacked-out": 4
       },
-      "decisionMs": 52.3,
-      "decisionMaxMs": 2053.1
+      "decisionMs": 32.3,
+      "decisionMaxMs": 1413.7
     },
     {
       "config": "base",
@@ -409,8 +409,8 @@
       "split": "design",
       "games": 48,
       "wins": {
-        "corp": 25,
-        "runner": 23,
+        "corp": 24,
+        "runner": 24,
         "none": 0
       },
       "reasons": {
@@ -430,8 +430,8 @@
         "corp:rich-credit-click": 8,
         "corp:thin-install": 2
       },
-      "decisionMs": 29.6,
-      "decisionMaxMs": 1042.3
+      "decisionMs": 50.7,
+      "decisionMaxMs": 1849.2
     },
     {
       "config": "base",
@@ -443,8 +443,8 @@
       "split": "test",
       "games": 48,
       "wins": {
-        "corp": 30,
-        "runner": 18,
+        "corp": 29,
+        "runner": 19,
         "none": 0
       },
       "reasons": {
@@ -452,19 +452,18 @@
         "Flatline": 1
       },
       "mistakes": {
-        "corp:stolen-from-remote": 13,
+        "corp:stolen-from-remote": 12,
         "corp:broke-with-economy-in-hand": 3,
         "runner:paid-and-stopped-new-ice": 21,
         "runner:rich-credit-click": 45,
-        "corp:unrezzable-install": 13,
+        "corp:unrezzable-install": 12,
         "runner:paid-and-stopped-known-ice": 3,
-        "corp:broke-streak": 1,
         "corp:rez-to-broke": 2,
         "corp:thin-install": 1,
         "corp:rich-credit-click": 2
       },
-      "decisionMs": 27.7,
-      "decisionMaxMs": 1186
+      "decisionMs": 47.4,
+      "decisionMaxMs": 2076
     },
     {
       "config": "base",
@@ -497,8 +496,8 @@
         "runner:paid-and-stopped-jacked-out": 3,
         "corp:rez-to-broke": 1
       },
-      "decisionMs": 49,
-      "decisionMaxMs": 2191.9
+      "decisionMs": 33.9,
+      "decisionMaxMs": 1577.6
     },
     {
       "config": "base",
@@ -531,8 +530,8 @@
         "runner:paid-and-stopped-known-ice": 11,
         "corp:rez-to-broke": 2
       },
-      "decisionMs": 44.2,
-      "decisionMaxMs": 1661
+      "decisionMs": 30.7,
+      "decisionMaxMs": 1136.8
     },
     {
       "config": "base",
@@ -563,8 +562,8 @@
         "corp:rich-credit-click": 12,
         "corp:unrezzable-install": 6
       },
-      "decisionMs": 30.5,
-      "decisionMaxMs": 1404.9
+      "decisionMs": 25.6,
+      "decisionMaxMs": 1143.8
     },
     {
       "config": "base",
@@ -599,8 +598,8 @@
         "runner:rich-credit-click": 5,
         "runner:paid-and-stopped-jacked-out": 2
       },
-      "decisionMs": 34,
-      "decisionMaxMs": 2224.4
+      "decisionMs": 28.7,
+      "decisionMaxMs": 1782.8
     },
     {
       "config": "base",
@@ -632,8 +631,8 @@
         "runner:paid-and-stopped-known-ice": 3,
         "runner:rich-credit-click": 4
       },
-      "decisionMs": 22.9,
-      "decisionMaxMs": 803.5
+      "decisionMs": 24.1,
+      "decisionMaxMs": 881.9
     },
     {
       "config": "base",
@@ -665,8 +664,8 @@
         "corp:thin-install": 3,
         "corp:unrezzable-install": 12
       },
-      "decisionMs": 21.2,
-      "decisionMaxMs": 694.3
+      "decisionMs": 22.4,
+      "decisionMaxMs": 792
     },
     {
       "config": "base",
@@ -699,8 +698,8 @@
         "corp:thin-install-stolen": 1,
         "runner:paid-and-stopped-jacked-out": 1
       },
-      "decisionMs": 45.9,
-      "decisionMaxMs": 1652.4
+      "decisionMs": 50,
+      "decisionMaxMs": 1822.6
     },
     {
       "config": "base",
@@ -734,8 +733,8 @@
         "runner:paid-and-stopped-known-ice": 4,
         "runner:rich-credit-click": 1
       },
-      "decisionMs": 51.1,
-      "decisionMaxMs": 2273.4
+      "decisionMs": 53.9,
+      "decisionMaxMs": 2416.3
     },
     {
       "config": "base",
@@ -769,8 +768,8 @@
         "corp:rich-credit-click": 13,
         "runner:paid-and-stopped-jacked-out": 1
       },
-      "decisionMs": 21.3,
-      "decisionMaxMs": 712.3
+      "decisionMs": 42.9,
+      "decisionMaxMs": 1534.8
     },
     {
       "config": "base",
@@ -803,8 +802,8 @@
         "corp:rez-to-broke": 2,
         "corp:broke-streak": 2
       },
-      "decisionMs": 20.9,
-      "decisionMaxMs": 797
+      "decisionMs": 43,
+      "decisionMaxMs": 1727.4
     },
     {
       "config": "base",
@@ -836,8 +835,8 @@
         "corp:rich-credit-click": 2,
         "corp:thin-install-stolen": 1
       },
-      "decisionMs": 18.3,
-      "decisionMaxMs": 606.6
+      "decisionMs": 38.9,
+      "decisionMaxMs": 1231.3
     },
     {
       "config": "base",
@@ -868,8 +867,8 @@
         "runner:paid-and-stopped-new-ice": 5,
         "corp:broke-with-economy-in-hand": 1
       },
-      "decisionMs": 17.2,
-      "decisionMaxMs": 724
+      "decisionMs": 36.5,
+      "decisionMaxMs": 1568.1
     },
     {
       "config": "base",
@@ -902,8 +901,8 @@
         "corp:rich-credit-click": 4,
         "runner:paid-and-stopped-jacked-out": 1
       },
-      "decisionMs": 26.9,
-      "decisionMaxMs": 1062.8
+      "decisionMs": 20.9,
+      "decisionMaxMs": 889.4
     },
     {
       "config": "base",
@@ -935,8 +934,8 @@
         "corp:unrezzable-install": 5,
         "corp:thin-install-stolen": 1
       },
-      "decisionMs": 27.4,
-      "decisionMaxMs": 1083
+      "decisionMs": 21.6,
+      "decisionMaxMs": 762.5
     },
     {
       "config": "base",
@@ -969,8 +968,8 @@
         "corp:broke-streak": 3,
         "runner:rich-credit-click": 1
       },
-      "decisionMs": 31.1,
-      "decisionMaxMs": 2088.6
+      "decisionMs": 19.6,
+      "decisionMaxMs": 1161.4
     },
     {
       "config": "base",
@@ -1002,8 +1001,8 @@
         "corp:unrezzable-install": 11,
         "runner:rich-credit-click": 3
       },
-      "decisionMs": 30.1,
-      "decisionMaxMs": 3121.7
+      "decisionMs": 18.9,
+      "decisionMaxMs": 1624.4
     },
     {
       "config": "base",
@@ -1036,8 +1035,8 @@
         "corp:thin-install-stolen": 1,
         "corp:rich-credit-click": 1
       },
-      "decisionMs": 13.9,
-      "decisionMaxMs": 2307.4
+      "decisionMs": 18.6,
+      "decisionMaxMs": 3404.4
     },
     {
       "config": "base",
@@ -1072,8 +1071,8 @@
         "corp:rich-credit-click": 2,
         "corp:broke-streak": 1
       },
-      "decisionMs": 12.8,
-      "decisionMaxMs": 1011.8
+      "decisionMs": 17.3,
+      "decisionMaxMs": 1384.6
     },
     {
       "config": "base",
@@ -1105,8 +1104,8 @@
         "corp:broke-with-economy-in-hand": 4,
         "runner:rich-credit-click": 1
       },
-      "decisionMs": 24.6,
-      "decisionMaxMs": 2501.2
+      "decisionMs": 26.3,
+      "decisionMaxMs": 2643.6
     },
     {
       "config": "base",
@@ -1139,8 +1138,8 @@
         "corp:broke-with-economy-in-hand": 4,
         "corp:broke-streak": 1
       },
-      "decisionMs": 23.2,
-      "decisionMaxMs": 1689.7
+      "decisionMs": 24.2,
+      "decisionMaxMs": 1681.6
     },
     {
       "config": "base",
@@ -1171,8 +1170,8 @@
         "corp:rich-credit-click": 2,
         "corp:thin-install": 1
       },
-      "decisionMs": 13.5,
-      "decisionMaxMs": 1167.4
+      "decisionMs": 20.6,
+      "decisionMaxMs": 1782.1
     },
     {
       "config": "base",
@@ -1189,23 +1188,23 @@
         "none": 0
       },
       "reasons": {
-        "Agenda": 44,
-        "Flatline": 4
+        "Agenda": 43,
+        "Flatline": 5
       },
       "mistakes": {
         "runner:paid-and-stopped-new-ice": 19,
+        "runner:paid-and-stopped-known-ice": 2,
         "corp:unrezzable-install": 6,
-        "runner:rich-credit-click": 10,
+        "runner:rich-credit-click": 8,
         "corp:broke-streak": 5,
         "corp:stolen-from-remote": 16,
-        "runner:paid-and-stopped-known-ice": 2,
         "corp:thin-install": 2,
         "corp:broke-with-economy-in-hand": 1,
         "corp:rez-to-broke": 4,
         "corp:rich-credit-click": 5
       },
-      "decisionMs": 14.1,
-      "decisionMaxMs": 1189.3
+      "decisionMs": 21.5,
+      "decisionMaxMs": 1712.2
     },
     {
       "config": "base",
@@ -1217,19 +1216,19 @@
       "split": "design",
       "games": 48,
       "wins": {
-        "corp": 25,
-        "runner": 23,
+        "corp": 24,
+        "runner": 24,
         "none": 0
       },
       "reasons": {
-        "Agenda": 41,
-        "Flatline": 6,
+        "Agenda": 42,
+        "Flatline": 5,
         "Decked": 1
       },
       "mistakes": {
         "runner:paid-and-stopped-new-ice": 17,
         "corp:stolen-from-remote": 16,
-        "corp:broke-with-economy-in-hand": 2,
+        "corp:broke-with-economy-in-hand": 3,
         "runner:rich-credit-click": 10,
         "runner:paid-and-stopped-known-ice": 2,
         "corp:broke-streak": 2,
@@ -1238,8 +1237,8 @@
         "corp:rich-credit-click": 2,
         "corp:thin-install": 3
       },
-      "decisionMs": 19,
-      "decisionMaxMs": 1916.9
+      "decisionMs": 14.8,
+      "decisionMaxMs": 1395.8
     },
     {
       "config": "base",
@@ -1271,8 +1270,8 @@
         "corp:thin-install": 5,
         "corp:rich-credit-click": 6
       },
-      "decisionMs": 18.3,
-      "decisionMaxMs": 1844.7
+      "decisionMs": 14,
+      "decisionMaxMs": 1438.5
     },
     {
       "config": "base",
@@ -1284,26 +1283,26 @@
       "split": "design",
       "games": 48,
       "wins": {
-        "corp": 22,
-        "runner": 26,
+        "corp": 24,
+        "runner": 24,
         "none": 0
       },
       "reasons": {
-        "Agenda": 47,
-        "Flatline": 1
+        "Agenda": 46,
+        "Flatline": 2
       },
       "mistakes": {
         "corp:stolen-from-remote": 18,
-        "runner:paid-and-stopped-new-ice": 20,
-        "runner:paid-and-stopped-known-ice": 4,
+        "runner:paid-and-stopped-new-ice": 21,
+        "runner:paid-and-stopped-known-ice": 5,
         "corp:unrezzable-install": 12,
         "runner:rich-credit-click": 9,
         "corp:thin-install": 3,
         "corp:broke-streak": 2,
-        "corp:rich-credit-click": 1
+        "corp:rich-credit-click": 2
       },
-      "decisionMs": 29.4,
-      "decisionMaxMs": 2754.8
+      "decisionMs": 18.3,
+      "decisionMaxMs": 1614.6
     },
     {
       "config": "base",
@@ -1315,20 +1314,20 @@
       "split": "test",
       "games": 48,
       "wins": {
-        "corp": 23,
-        "runner": 25,
+        "corp": 21,
+        "runner": 27,
         "none": 0
       },
       "reasons": {
-        "Agenda": 46,
-        "Flatline": 2
+        "Agenda": 47,
+        "Flatline": 1
       },
       "mistakes": {
-        "corp:stolen-from-remote": 19,
-        "runner:paid-and-stopped-new-ice": 14,
-        "corp:unrezzable-install": 7,
+        "corp:stolen-from-remote": 20,
+        "runner:paid-and-stopped-new-ice": 11,
+        "corp:unrezzable-install": 4,
+        "runner:rich-credit-click": 14,
         "corp:rez-to-broke": 3,
-        "runner:rich-credit-click": 11,
         "corp:broke-streak": 1,
         "corp:thin-install": 8,
         "corp:thin-install-stolen": 2,
@@ -1336,8 +1335,8 @@
         "runner:paid-and-stopped-known-ice": 1,
         "corp:rich-credit-click": 1
       },
-      "decisionMs": 26.2,
-      "decisionMaxMs": 1977.9
+      "decisionMs": 15.6,
+      "decisionMaxMs": 1018.5
     },
     {
       "config": "base",
@@ -1369,8 +1368,8 @@
         "corp:thin-install-stolen": 1,
         "runner:paid-and-stopped-known-ice": 2
       },
-      "decisionMs": 32.9,
-      "decisionMaxMs": 1410.9
+      "decisionMs": 26.1,
+      "decisionMaxMs": 1158
     },
     {
       "config": "base",
@@ -1402,8 +1401,8 @@
         "corp:unrezzable-install": 3,
         "runner:paid-and-stopped-new-ice": 4
       },
-      "decisionMs": 33.4,
-      "decisionMaxMs": 2090.8
+      "decisionMs": 27.1,
+      "decisionMaxMs": 1488.6
     },
     {
       "config": "base",
@@ -1434,8 +1433,8 @@
         "corp:rich-credit-click": 6,
         "corp:unrezzable-install": 3
       },
-      "decisionMs": 20.1,
-      "decisionMaxMs": 849.7
+      "decisionMs": 24.3,
+      "decisionMaxMs": 1123.1
     },
     {
       "config": "base",
@@ -1468,8 +1467,8 @@
         "runner:paid-and-stopped-known-ice": 4,
         "runner:rich-credit-click": 1
       },
-      "decisionMs": 19.4,
-      "decisionMaxMs": 1028.4
+      "decisionMs": 23.4,
+      "decisionMaxMs": 1192
     },
     {
       "config": "base",
@@ -1502,8 +1501,8 @@
         "corp:broke-with-economy-in-hand": 4,
         "runner:paid-and-stopped-known-ice": 1
       },
-      "decisionMs": 16.9,
-      "decisionMaxMs": 1079.6
+      "decisionMs": 22.2,
+      "decisionMaxMs": 1561.5
     },
     {
       "config": "base",
@@ -1535,8 +1534,8 @@
         "runner:paid-and-stopped-new-ice": 9,
         "corp:thin-install-stolen": 2
       },
-      "decisionMs": 20.1,
-      "decisionMaxMs": 711.3
+      "decisionMs": 26.2,
+      "decisionMaxMs": 937.4
     },
     {
       "config": "base",
@@ -1569,8 +1568,8 @@
         "runner:paid-and-stopped-known-ice": 5,
         "runner:rich-credit-click": 1
       },
-      "decisionMs": 26.2,
-      "decisionMaxMs": 2063.5
+      "decisionMs": 22.3,
+      "decisionMaxMs": 1514.5
     },
     {
       "config": "base",
@@ -1604,8 +1603,8 @@
         "corp:thin-install": 6,
         "corp:thin-install-stolen": 3
       },
-      "decisionMs": 22.2,
-      "decisionMaxMs": 1252.2
+      "decisionMs": 19,
+      "decisionMaxMs": 1065.9
     },
     {
       "config": "base",
@@ -1637,8 +1636,8 @@
         "corp:rez-to-broke": 4,
         "corp:thin-install-stolen": 1
       },
-      "decisionMs": 20.8,
-      "decisionMaxMs": 1141.5
+      "decisionMs": 28.1,
+      "decisionMaxMs": 1633.5
     },
     {
       "config": "base",
@@ -1669,8 +1668,8 @@
         "corp:thin-install": 3,
         "corp:broke-with-economy-in-hand": 1
       },
-      "decisionMs": 22,
-      "decisionMaxMs": 1304.6
+      "decisionMs": 29.5,
+      "decisionMaxMs": 1585.4
     },
     {
       "config": "base",
@@ -1701,8 +1700,8 @@
         "runner:rich-credit-click": 8,
         "runner:paid-and-stopped-jacked-out": 1
       },
-      "decisionMs": 16.3,
-      "decisionMaxMs": 840.7
+      "decisionMs": 16.9,
+      "decisionMaxMs": 868.7
     },
     {
       "config": "base",
@@ -1736,8 +1735,8 @@
         "corp:broke-with-economy-in-hand": 1,
         "corp:thin-install-stolen": 2
       },
-      "decisionMs": 13.7,
-      "decisionMaxMs": 1131.3
+      "decisionMs": 13.9,
+      "decisionMaxMs": 1072.5
     }
   ]
 }
