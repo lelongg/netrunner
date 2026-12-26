@@ -1,65 +1,65 @@
 # Learned evaluation fit
 
-418535 positions from 27357 games · train 334385, holdout 84150 (by game)
+416772 positions from 27257 games · train 333119, holdout 83653 (by game)
 
 | set | log-loss | baseline log-loss | accuracy | corp win rate |
 |---|---|---|---|---|
-| train | 0.541 | 0.650 | 72.2 % | 64.6 % |
-| holdout | 0.547 | 0.646 | 71.9 % | 65.2 % |
+| train | 0.541 | 0.649 | 72.2 % | 64.7 % |
+| holdout | 0.548 | 0.649 | 71.9 % | 64.8 % |
 
 | holdout slice | n | log-loss | accuracy |
 |---|---|---|---|
-| turns 1-4 | 21843 | 0.637 | 65.0 % |
-| turns 5-8 | 21308 | 0.584 | 69.4 % |
-| turns 9-12 | 19399 | 0.515 | 74.7 % |
-| turns 13+ | 21600 | 0.449 | 78.8 % |
+| turns 1-4 | 21758 | 0.638 | 64.9 % |
+| turns 5-8 | 21208 | 0.583 | 69.5 % |
+| turns 9-12 | 19283 | 0.516 | 74.7 % |
+| turns 13+ | 21404 | 0.451 | 78.8 % |
 
 Weights on standardized features (positive favours the Corp):
 
 | feature | weight |
 |---|---|
-| staticValue | +0.428 |
-| deck:core-nbn | -0.257 |
-| runnerPoints | -0.203 |
+| staticValue | +0.429 |
+| deck:core-nbn | -0.256 |
 | runnerPointsToWin | +0.203 |
-| deck:core-weyland | +0.196 |
-| pointsToWin | -0.193 |
-| points | +0.193 |
+| runnerPoints | -0.203 |
+| deck:core-weyland | +0.200 |
+| points | +0.192 |
+| pointsToWin | -0.192 |
 | threatGain | +0.174 |
 | remoteProgress | +0.132 |
 | remoteAgendaPoints | +0.130 |
 | hqIce | +0.112 |
 | rdDensity | -0.110 |
-| agendasInHand | -0.089 |
-| deck:core-anarch | -0.088 |
-| deck | +0.087 |
+| agendasInHand | -0.088 |
+| deck:core-anarch | -0.087 |
 | runnerRig | -0.086 |
 | runnerCoverage | -0.085 |
-| agendaPointsInHand | -0.071 |
-| remoteIce | +0.071 |
+| deck | +0.081 |
+| creditLead | +0.071 |
+| agendaPointsInHand | -0.068 |
 | oddsRD | -0.068 |
-| creditLead | +0.067 |
-| deck:core-hb | +0.065 |
+| remoteIce | +0.068 |
+| deck:core-hb | +0.063 |
 | deck:core-shaper | +0.062 |
-| runnerBreakers | -0.059 |
+| runnerBreakers | -0.061 |
+| archivesAgendas | -0.059 |
 | threatLoss | -0.056 |
-| runnerCredits | -0.055 |
-| archivesAgendas | -0.055 |
-| hqUnrezzed | +0.048 |
-| remotes | -0.046 |
-| runnerTags | +0.041 |
-| remoteUnrezzed | +0.036 |
-| credits | +0.036 |
-| rezDebt | +0.035 |
-| unfunded | -0.035 |
-| hand | +0.030 |
-| deck:core-criminal | +0.025 |
-| rdIce | +0.021 |
-| oddsRemote | +0.020 |
-| oddsHQ | -0.019 |
-| deck:core-jinteki | -0.008 |
+| runnerCredits | -0.053 |
+| remotes | -0.048 |
+| hqUnrezzed | +0.043 |
+| credits | +0.041 |
+| runnerTags | +0.039 |
+| remoteUnrezzed | +0.038 |
+| rezDebt | +0.036 |
+| unfunded | -0.032 |
+| hand | +0.028 |
+| deck:core-criminal | +0.024 |
+| rdIce | +0.022 |
+| oddsHQ | -0.022 |
+| oddsRemote | +0.019 |
+| deck:core-jinteki | -0.010 |
 | turn | -0.008 |
-| economyAssets | -0.005 |
-| runnerHand | +0.003 |
-| rdUnrezzed | -0.000 |
+| economyAssets | -0.006 |
+| runnerHand | +0.005 |
+| rdUnrezzed | -0.002 |
 | badPub | +0.000 |
